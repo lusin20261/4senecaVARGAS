@@ -7,8 +7,9 @@ while True:
     print("¿qué operación deseas hacer")
     print("1. sumar")
     print("2. resta")
-    print("3. salir")
-    print("============================")
+    print("3. multiplicacion")
+    print("divicion")
+    print("salir")
 
     opcion=input("elige una opción: ")
     if opcion == "1":
